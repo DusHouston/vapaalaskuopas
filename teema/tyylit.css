@@ -1478,3 +1478,66 @@ a { color: var(--navy-2); }
 .ek-ikoni { border-radius: 10px; }
 
 .ek-menetelma li { border-left-color: var(--oranssi); }
+
+/* =========================================================
+   Ilme 3 – kuvakansi läpinäkyvän ylätunnisteen alla,
+   kaareva alareuna ja keskitetyt otsikot
+   ========================================================= */
+
+/* Läpinäkyvä ylätunniste kuvan päällä */
+body:has(.kuvakansi) .ylapalkki {
+  margin-bottom: -72px;
+  background: transparent; border-bottom-color: transparent;
+  backdrop-filter: none; -webkit-backdrop-filter: none;
+  transition: background .25s ease, border-color .25s ease, box-shadow .25s ease;
+}
+body:has(.kuvakansi) .ylapalkki:not(.kiintea):not(:has(.auki)) .logo,
+body:has(.kuvakansi) .ylapalkki:not(.kiintea):not(:has(.auki)) .valikko-linkki,
+body:has(.kuvakansi) .ylapalkki:not(.kiintea):not(:has(.auki)) .valikko-avaa,
+body:has(.kuvakansi) .ylapalkki:not(.kiintea):not(:has(.auki)) .ennustelinkki,
+body:has(.kuvakansi) .ylapalkki:not(.kiintea):not(:has(.auki)) .kuvakenappi { color: #fff; }
+body:has(.kuvakansi) .ylapalkki:not(.kiintea):not(:has(.auki)) .hakunappi { color: #fff; background: rgba(255,255,255,.12); border-color: rgba(255,255,255,.45); }
+body:has(.kuvakansi) .ylapalkki:not(.kiintea):not(:has(.auki)) .ennustelinkki:hover,
+body:has(.kuvakansi) .ylapalkki:not(.kiintea):not(:has(.auki)) .valikko-avaa:hover,
+body:has(.kuvakansi) .ylapalkki:not(.kiintea):not(:has(.auki)) .kuvakenappi:hover { background: rgba(255,255,255,.14); }
+body:has(.kuvakansi) .ylapalkki:not(.kiintea):not(:has(.auki)) .valikko-kohta.aktiivinen .valikko-linkki::after { background: #fff; }
+body:has(.kuvakansi) .ylapalkki.kiintea,
+body:has(.kuvakansi) .ylapalkki:has(.auki) {
+  background: rgba(255,255,255,.97); border-bottom-color: var(--viiva);
+  box-shadow: 0 6px 24px -18px rgba(15,35,56,.45);
+}
+@media (max-width: 860px) { body:has(.kuvakansi) .ylapalkki { margin-bottom: -60px; } }
+
+/* Kuvakansi ja kaari */
+.kuvakansi { position: relative; isolation: isolate; overflow: hidden; background: var(--navy); }
+.kaari-reuna { position: absolute; left: 0; right: 0; bottom: -1px; z-index: 2; width: 100%; height: clamp(34px, 6vw, 90px); fill: var(--tausta); pointer-events: none; }
+.kuvakansi-banneri { height: clamp(300px, 34vw, 440px); }
+.kuvakansi-banneri img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; z-index: -2; }
+.kuvakansi-banneri::after {
+  content: ""; position: absolute; inset: 0; z-index: -1;
+  background: linear-gradient(180deg, rgba(15,35,56,.62) 0%, rgba(15,35,56,.15) 38%, rgba(15,35,56,.05) 70%, rgba(15,35,56,.18) 100%);
+}
+.ek-kansi { padding-bottom: clamp(20px, 4vw, 50px); }
+.ek-kansi-sisus { padding-top: 140px; }
+.ek-luottamus { border-bottom: 0; }
+
+/* Keskitetyt otsikot kansikuvan alla */
+.murupolku { justify-content: center; padding-top: 4px; }
+.sivuotsikko, .artikkeli-otsikko { text-align: center; margin-inline: auto; max-width: 860px; }
+.sivuotsikko { padding-block: 18px 12px; margin-bottom: 28px; }
+.sivuotsikko p { margin-inline: auto; }
+.sivuotsikko .hyppylinkit { justify-content: center; }
+.artikkeli-otsikko { padding-top: 14px; }
+.artikkeli-otsikko h1 { font-size: clamp(1.9rem, 1.25rem + 2.8vw, 3.1rem); line-height: 1.08; margin-top: 12px; }
+.artikkeli-otsikko .ingressi { max-width: 62ch; margin-inline: auto; }
+.artikkeli-meta { justify-content: center; border-top: 0; padding-top: 0; margin-top: 18px; }
+.artikkeli-meta span + span::before { content: ""; display: inline-block; width: 1px; height: 14px; margin-right: 14px; background: var(--viiva-2); vertical-align: -2px; }
+.affiliate-ilmoitus { max-width: 62ch; margin-inline: auto; }
+.artikkeli-otsikko .kortti-kategoria {
+  display: inline-block; padding: 5px 12px; border-radius: 999px;
+  background: #fdeee8; color: var(--oranssi-2); text-decoration: none; font-weight: 650;
+}
+@media (min-width: 861px) { .sivuotsikko { padding-block: 24px 20px; } }
+.pk-nosto { text-transform: none; letter-spacing: 0; font-size: .76rem; font-weight: 650; border-radius: 999px; padding: 4px 10px; }
+.luonnos-merkki, .osto-merkki, .aiheryhma h3, .taulukko-kaari td:not(:first-child)::before { text-transform: none; letter-spacing: 0; }
+.pikakatsaus { border-radius: 18px; }

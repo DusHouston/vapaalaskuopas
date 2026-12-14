@@ -55,6 +55,10 @@
 
 <script>
 (function () {
+  var yp = document.querySelector('.ylapalkki');
+  if (yp) { var f = function () { yp.classList.toggle('kiintea', window.scrollY > 24); }; addEventListener('scroll', f, { passive: true }); f(); }
+})();
+(function () {
   document.querySelectorAll('[data-karuselli]').forEach(function (n) {
     var k = document.getElementById(n.getAttribute('data-karuselli'));
     if (!k) return;
