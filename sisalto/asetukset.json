@@ -1,7 +1,7 @@
 {
   "nimi": "Vapaalaskuopas",
-  "iskulause": "Vaatteet, varusteet ja lumiturvallisuus vapaalaskuun",
-  "kansiOtsikko": "Vaatteet, varusteet ja lumiturvallisuus vapaalaskuun",
+  "iskulause": "Lumiturvallisuusvarusteet, vaatteet ja oppaat vapaalaskuun",
+  "kansiOtsikko": "Lumiturvallisuus, varusteet ja vaatteet vapaalaskuun",
   "url": "https://vapaalaskuopas.fi",
   "kuvaus": "Suomenkielinen opas vapaalaskuun: vaatteiden ja varusteiden vertailut ja ostajan oppaat sekä lumiturvallisuuden ja laskukohteiden oppaat.",
   "kieli": "fi",
@@ -277,5 +277,119 @@
     "lumivyoryreppu-patruuna-vai-sahko:Lumivyöryreput",
     "lumivyoryennusteen-lukeminen:Lumivyöryennuste"
   ],
-  "kansiTeksti": "Vertailut ja ostajan oppaat vapaalaskun vaatteisiin ja varusteisiin sekä oppaat lumiturvallisuuteen ja laskukohteisiin. Valitse varusteet käyttötarkoituksen mukaan ja opi liikkumaan turvallisesti tuntureilla."
+  "kansiTeksti": "Puolueettomat vertailut piippareista, lumivyöryrepuista ja vapaalaskuvaatteista sekä oppaat lumiturvallisuuteen ja Suomen vapaalaskukohteisiin.",
+  "etusivu": {
+    "kansiSilmays": "Riippumaton suomenkielinen opas",
+    "kansiNapit": [
+      {
+        "teksti": "Lumiturvallisuusvarusteet",
+        "url": "/varusteet/lumiturvallisuusvarusteet-vapaalaskuun/"
+      },
+      {
+        "teksti": "Lumivyöryreput",
+        "url": "/varusteet/lumivyoryreppu-patruuna-vai-sahko/"
+      }
+    ],
+    "luottamus": [
+      {
+        "otsikko": "Tuotetiedot tarkistettu",
+        "teksti": "valmistajien teknisistä tiedoista"
+      },
+      {
+        "otsikko": "Lähteet näkyvillä",
+        "teksti": "jokaisen artikkelin lopussa"
+      },
+      {
+        "otsikko": "Suomen olosuhteisiin",
+        "teksti": "tunturit, pakkanen ja lumivyöryennuste"
+      }
+    ],
+    "paavertailut": [
+      {
+        "a": "lumiturvallisuusvarusteet-vapaalaskuun",
+        "merkinta": "Vertailu",
+        "otsikko": "Piippari, sonda, lapio ja valmiit setit",
+        "kuvaus": "Lumivyörypiipparit, sondat, lapiot ja valmiit lumiturvallisuussetit: vaatimukset, valintaperusteet ja mallit teknisine tietoineen.",
+        "kuva": "turva-1200.jpg",
+        "kuvaPieni": "turva-640.jpg",
+        "alt": "Lumivyörypiippari etsintätilassa, sonda ja lapio tunturin rinteellä",
+        "cta": "Katso piipparit ja setit"
+      },
+      {
+        "a": "lumivyoryreppu-patruuna-vai-sahko",
+        "merkinta": "Vertailu",
+        "otsikko": "Lumivyöryreput: patruuna vai sähkö",
+        "kuvaus": "Miten ilmapussi suojaa, mitä tutkimukset kertovat ja miten patruuna- ja sähköjärjestelmät eroavat. Kymmenen reppua vertailussa.",
+        "cta": "Katso lumivyöryreput"
+      }
+    ],
+    "suositukset": [
+      {
+        "a": "lumiturvallisuusvarusteet-vapaalaskuun",
+        "t": "Safety Box Evo BT",
+        "merkinta": "Aloitussetti"
+      },
+      {
+        "a": "lumiturvallisuusvarusteet-vapaalaskuun",
+        "t": "Focus Voice",
+        "merkinta": "Piippari"
+      },
+      {
+        "a": "lumivyoryreppu-patruuna-vai-sahko",
+        "t": "Avabag LiTRIC Freeride 28",
+        "merkinta": "Sähköinen lumivyöryreppu"
+      },
+      {
+        "a": "lumivyoryreppu-patruuna-vai-sahko",
+        "t": "Airbag Ride 24 Switch",
+        "merkinta": "Patruunareppu"
+      }
+    ],
+    "varusteLinkit": [
+      "lumivyorypiippari-ostoopas:Piipparin valinta",
+      "sonda-ja-lapio-ostoopas:Sondan ja lapion valinta",
+      "vuokraus-lumiturvallisuusvarusteet:Varusteiden vuokraus",
+      "vapaalaskuvarusteet-mita-tarvitset:Varustelista"
+    ],
+    "vaateLinkit": [
+      "kuoritakki-vapaalaskuun:Kuoritakin valinta",
+      "kuorihousut-vapaalaskuun:Kuorihousujen valinta",
+      "valikerros-ja-lampotakki:Välikerros ja lämpötakki",
+      "pukeutuminen-vapaalaskuun:Miten pukeutua vapaalaskuun"
+    ],
+    "lahjat": {
+      "a": "lahjaideat-vapaalaskijalle",
+      "merkinta": "Joulu 2026",
+      "otsikko": "Lahjaideat vapaalaskijalle",
+      "kuvaus": "Kymmenen lahjaa hintaluokittain: lumivyöryopas, tunturikartta ja termospullo alle 60 eurolla, laskettelulasit ja kypärä sekä lumiturvallisuussetti."
+    },
+    "muutVarusteet": [
+      "vapaalaskureppu-koko-ja-pakkaaminen",
+      "kypara-vapaalaskuun",
+      "laskettelulasit-vapaalaskuun",
+      "nousukarvat-valinta-ja-huolto"
+    ],
+    "kohteet": [
+      "vapaalaskukohteet-suomessa",
+      "kilpisjarvi-vapaalasku",
+      "yllas-vapaalasku"
+    ],
+    "menetelma": {
+      "otsikko": "Tiedot tarkistetaan, lähteet kerrotaan",
+      "kohdat": [
+        {
+          "otsikko": "Tekniset tiedot lähteestä",
+          "teksti": "Tuotetiedot, mitat ja painot tarkistetaan valmistajien ja jälleenmyyjien tuotekuvauksista."
+        },
+        {
+          "otsikko": "Lumiturvallisuus viranomaislähteistä",
+          "teksti": "Lumivyöryennusteen ja vaara-asteiden tiedot perustuvat Ilmatieteen laitoksen ja eurooppalaisen EAWS-järjestelmän aineistoihin."
+        },
+        {
+          "otsikko": "Kumppanuuslinkit merkitty",
+          "teksti": "Osa tuotelinkeistä on kumppanuuslinkkejä. Ne eivät vaikuta siihen, mitkä tuotteet esitellään tai miten niitä arvioidaan."
+        }
+      ]
+    }
+  }
 }
