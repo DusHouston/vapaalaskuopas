@@ -76,7 +76,6 @@ plus: Harjoitustäytöt eivät maksa mitään
 plus: Ei patruunaa: ei lentorajoituksia patruunan osalta
 plus: Kevyt sähköjärjestelmä, modulaarinen reppuosa
 miinus: Hinta
-miinus: Sukset kiinnittyvät vain vinottain, ei A-asentoon
 sopii: laskeet paljon off-pisteä, haluat harjoitella laukaisua ja matkustat lentäen.
 linkki: https://to.scandinavianoutdoor.fi/t/t?a=1119705543&as=2101461952&t=2&tk=1&epi=lumiturvallisuus&url=scandinavianoutdoor.fi/ortovox/talvilajit/laskettelu/lumiturvallisuus/avabag-litric-freeride-28/
 teksti: Katso Avabag LiTRIC Freeride 28
@@ -93,7 +92,6 @@ plus: Harjoitustäytöt eivät maksa mitään
 plus: 30 litraa riittää koko päivän retkelle
 plus: Reisihihna pitää repun paikallaan
 miinus: Hinta
-miinus: Selän pituus 42–50 cm ei sovi kaikille, pienempi S-koko on erikseen
 sopii: teet pitkiä nousuja ja haluat sähköisen järjestelmän koko päivän reppuun.
 linkki: https://to.scandinavianoutdoor.fi/t/t?a=1119705543&as=2101461952&t=2&tk=1&epi=lumiturvallisuus&url=scandinavianoutdoor.fi/ortovox/talvilajit/laskettelu/lumiturvallisuus/avabag-litric-tour-30/
 teksti: Katso Avabag LiTRIC Tour 30
