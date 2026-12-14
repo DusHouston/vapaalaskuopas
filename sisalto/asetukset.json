@@ -25,13 +25,17 @@
       "slug": "lumiturvallisuus",
       "nimi": "Lumiturvallisuus",
       "kuva": "kat-lumiturvallisuus.jpg",
-      "kuvaus": "Lumivyöryt Suomessa, lumivyöryennusteen lukeminen, seuruepelastus ja lumiturvallisuuskurssit."
+      "kuvaus": "Lumivyöryt Suomessa, lumivyöryennusteen lukeminen, seuruepelastus ja lumiturvallisuuskurssit.",
+      "seoOtsikko": "Lumiturvallisuus: lumivyöryennuste, seuruepelastus ja kurssit"
     },
     {
       "slug": "kohteet",
       "nimi": "Kohteet",
       "kuva": "kat-kohteet.jpg",
-      "kuvaus": "Vapaalaskukohteet Suomessa ja retkien suunnittelu: Kilpisjärvi, Ylläs sekä reittioppaat ja kirjat."
+      "kuvaus": "Vapaalaskukohteet Suomessa: Kilpisjärvi, Ylläs, Pallas, Levi, Pyhä, Saariselkä ja Ruka sekä reittioppaat ja kirjat retkien suunnitteluun.",
+      "seoOtsikko": "Vapaalaskukohteet Suomessa: kohdeoppaat ja retken suunnittelu",
+      "h1": "Vapaalaskukohteet",
+      "johdanto": "Suomen vapaalaskukohteet ulottuvat Kilpisjärven jyrkistä tuntureista Ylläksen ja Pyhän merkittyihin off-piste-alueisiin ja Pallaksen luonnonlumirinteisiin. Kohdeoppaat kertovat maastosta, säännöistä, lumivyöryennusteen alueista ja palveluista. Reittioppaat ja kartat auttavat suunnittelemaan retket myös Pohjois-Norjaan ja Ruotsiin."
     }
   ],
   "valikko": [
@@ -111,18 +115,20 @@
       "ryhmat": [
         {
           "otsikko": "Varustelista",
-          "kuvaus": "Mitä varusteita vapaalaskuun tarvitaan ja missä järjestyksessä ne kannattaa hankkia.",
+          "kuvaus": "Mitä varusteita vapaalaskuun tarvitaan, missä järjestyksessä ne hankitaan ja lahjaideat.",
           "artikkelit": [
-            "vapaalaskuvarusteet-mita-tarvitset:Varustelista"
+            "vapaalaskuvarusteet-mita-tarvitset:Varustelista",
+            "lahjaideat-vapaalaskijalle:Lahjaideat vapaalaskijalle"
           ]
         },
         {
           "otsikko": "Lumiturvallisuusvarusteet",
-          "kuvaus": "Piippari, sonda ja lapio: jokaisen vapaalaskijan pakolliset turvavarusteet.",
+          "kuvaus": "Piippari, sonda ja lapio, valmiit setit ja varusteiden vuokraus.",
           "artikkelit": [
             "lumiturvallisuusvarusteet-vapaalaskuun:Piippari, sonda ja lapio",
             "lumivyorypiippari-ostoopas:Lumivyörypiipparin valinta",
-            "sonda-ja-lapio-ostoopas:Sondan ja lapion valinta"
+            "sonda-ja-lapio-ostoopas:Sondan ja lapion valinta",
+            "vuokraus-lumiturvallisuusvarusteet:Varusteiden vuokraus"
           ]
         },
         {
@@ -179,6 +185,7 @@
           "url": "/kohteet/",
           "kuvaus": "Vapaalaskualueet Suomessa: maasto, säännöt ja olosuhteet.",
           "artikkelit": [
+            "vapaalaskukohteet-suomessa:Vapaalaskukohteet Suomessa",
             "kilpisjarvi-vapaalasku:Kilpisjärvi",
             "yllas-vapaalasku:Ylläs"
           ]
@@ -232,12 +239,41 @@
     ],
     "lumiturvallisuuskurssit-suomessa": [
       "lumiturvallisuusvarusteet-vapaalaskuun"
+    ],
+    "lumivyoryreppu-patruuna-vai-sahko": [
+      "lumiturvallisuusvarusteet-vapaalaskuun"
+    ],
+    "yllas-vapaalasku": [
+      "lumiturvallisuusvarusteet-vapaalaskuun",
+      "parhaat-vapaalaskukuoritakit"
+    ],
+    "kilpisjarvi-vapaalasku": [
+      "lumiturvallisuusvarusteet-vapaalaskuun",
+      "parhaat-vapaalaskukuoritakit"
+    ],
+    "vapaalaskukohteet-suomessa": [
+      "lumiturvallisuusvarusteet-vapaalaskuun",
+      "parhaat-vapaalaskukuoritakit"
+    ],
+    "vapaalaskukirjat": [
+      "lumiturvallisuusvarusteet-vapaalaskuun"
+    ],
+    "lumivyoryennusteen-lukeminen": [
+      "lumiturvallisuusvarusteet-vapaalaskuun"
+    ],
+    "lumivyoryt-suomessa": [
+      "lumiturvallisuusvarusteet-vapaalaskuun"
+    ],
+    "vuokraus-lumiturvallisuusvarusteet": [
+      "lumiturvallisuusvarusteet-vapaalaskuun",
+      "lumivyoryreppu-patruuna-vai-sahko"
     ]
   },
   "suositut": [
     "parhaat-vapaalaskukuoritakit:Kuoritakit",
     "parhaat-vapaalaskuhousut:Vapaalaskuhousut",
     "lumiturvallisuusvarusteet-vapaalaskuun:Piippari, sonda ja lapio",
+    "vapaalaskukohteet-suomessa:Vapaalaskukohteet",
     "lumivyoryreppu-patruuna-vai-sahko:Lumivyöryreput",
     "lumivyoryennusteen-lukeminen:Lumivyöryennuste"
   ],
