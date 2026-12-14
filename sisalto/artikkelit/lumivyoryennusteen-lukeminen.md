@@ -1,9 +1,9 @@
 ---
-otsikko: Lumivyöryennusteen lukeminen: näin tulkitset Ilmatieteen laitoksen ennustetta
-kuvaus: Mistä osista lumivyöryennuste koostuu, mitä vaara-aste ja lumivyöryongelma tarkoittavat käytännössä ja miten ennuste muutetaan reittipäätökseksi.
+otsikko: Lumivyöryennuste: vaara-asteet 1–5 ja näin luet Ilmatieteen laitoksen ennustetta
+kuvaus: Mitä lumivyöryennusteen vaara-asteet 1–5 tarkoittavat, mitä kohtalainen ja huomattava lumivyöryvaara merkitsevät maastossa ja miten Ilmatieteen laitoksen ennuste muutetaan reittipäätökseksi.
 kategoria: lumiturvallisuus
 paivays: 2026-08-11
-paivitetty: 2026-08-11
+paivitetty: 2026-12-14
 avainsanat: [Lumiturvallisuus, Ennuste, Opas]
 nosto: true
 luonnos: false
@@ -39,15 +39,15 @@ Viisiportainen eurooppalainen asteikko:
 
 | Taso | Nimi | Mitä tarkoittaa |
 |---|---|---|
-| 1 | Vähäinen | Lumivyöryt epätodennäköisiä. Yksittäisiä heikkoja kohtia voi silti olla |
+| 1 | Pieni | Lumivyöryt epätodennäköisiä. Yksittäisiä heikkoja kohtia voi silti olla |
 | 2 | Kohtalainen | Luonnollinen laukeaminen epätodennäköistä, ihmisen laukaisema mahdollista |
-| 3 | Merkittävä | Luonnollinen laukeaminen mahdollista, ihmisen laukaisema todennäköistä |
+| 3 | Huomattava | Luonnollinen laukeaminen mahdollista, ihmisen laukaisema todennäköistä |
 | 4 | Suuri | Sekä luonnollinen että ihmisen laukaisema todennäköistä, laajoilla alueilla |
 | 5 | Erittäin suuri | Suuria vyöryjä laajoilla alueilla. Vyörymaastoa vältettävä kokonaan |
 
 :::kuva
 tiedosto: vaara-asteikko.svg
-alt: Viisiportainen vaara-asteikko tasoineen 1 vähäinen, 2 kohtalainen, 3 merkittävä, 4 suuri ja 5 erittäin suuri.
+alt: Viisiportainen vaara-asteikko tasoineen 1 pieni, 2 kohtalainen, 3 huomattava, 4 suuri ja 5 erittäin suuri.
 teksti: Asteikko ei ole lineaarinen. Ero tasojen 2 ja 3 välillä on suurempi kuin ero tasojen 1 ja 2 välillä.
 :::
 
@@ -60,6 +60,15 @@ Selitys on yksinkertainen: tasoilla 4 ja 5 harva lähtee liikkeelle, ja ne ovat 
 
 Taso 2 ei ole "turvallinen". Se tarkoittaa, että vaara on olemassa mutta rajatuissa paikoissa, ja sinun tehtäväsi on tunnistaa ne.
 :::
+
+### Mitä kohtalainen ja huomattava lumivyöryvaara tarkoittavat
+
+Tasoja 2 ja 3 kutsutaan arkikielessä usein keskitason lumivyöryvaroitukseksi. Ilmatieteen laitos kuvaa ne omin sanoin näin:
+
+- **2 – Kohtalainen:** kohonneet lumivyöryolosuhteet tietyissä maaston muodoissa. Lumipeite on paikoin heikosti sitoutunut, tyypillisesti ennusteessa mainituilla rinteen suunnilla, korkeuksilla ja maastonmuodoissa. Ihminen voi laukaista vyöryn erityisesti näissä kohdissa, mutta luonnollisia suuria vyöryjä ei yleensä odoteta.
+- **3 – Huomattava:** vaaralliset lumivyöryolosuhteet. Lumipeite on heikosti sitoutunut monilla jyrkillä rinteillä. Yksi laskija voi laukaista vyöryn, ja kauko-laukeamiset ovat mahdollisia. Tällä tasolla vyörymaastoon menemistä on rajattava tiukasti, ja jyrkkiä rinteitä, joita ennusteen ongelma koskee, on syytä välttää kokonaan.
+
+Käytännössä ero on siinä, kuinka laajalla alueella vaara on. Tasolla 2 vaaralliset kohdat ovat rajattuja ja tunnistettavissa ennusteen avulla. Tasolla 3 niitä on niin paljon, että yksittäisen rinteen arviointi ei enää riitä, vaan koko reitti valitaan loivaan maastoon.
 
 ### 2. Lumivyöryongelma
 

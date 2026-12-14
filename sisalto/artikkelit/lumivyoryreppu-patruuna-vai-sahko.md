@@ -1,9 +1,9 @@
 ---
-otsikko: Lumivyöryreppu: patruuna vai sähkö – järjestelmät ja mallit vertailussa
-kuvaus: Miten lumivyöryreppu toimii, mitä tutkimukset kertovat sen tehosta ja miten patruunakäyttöiset ja sähköiset järjestelmät eroavat. Vertailussa Ortovox, Arc'teryx, Scott, Pieps, Mammut, Arva ja BCA.
+otsikko: Lumivyöryreppu 2026: patruuna vai sähkö – 10 lumivyöryreppua vertailussa
+kuvaus: Miten lumivyöryreppu toimii, mitä tutkimukset kertovat sen tehosta ja miten patruunakäyttöiset ja sähköiset järjestelmät eroavat. Vertailussa kymmenen reppua: Ortovox, Arc'teryx, Scott, Pieps, Mammut, Arva ja BCA.
 kategoria: varusteet
 paivays: 2026-10-21
-paivitetty: 2026-10-21
+paivitetty: 2026-12-14
 avainsanat: [Vapaalasku, Lumiturvallisuus, Vertailu]
 nosto: false
 luonnos: false
@@ -14,12 +14,12 @@ luonnos: false
 - Noin viidesosassa tapauksista ilmapussi jää täyttymättä, useimmiten siksi, ettei käyttäjä laukaise sitä
 - **Patruunajärjestelmä** on edullisempi ja yksinkertainen, mutta jokainen täyttö kuluttaa patruunan, ja lentomatkustaminen vaatii järjestelyjä
 - **Sähköinen järjestelmä** (superkondensaattori tai akku) mahdollistaa useita täyttöjä ja maksuttomat harjoitustäytöt, mutta maksaa tyypillisesti kaksinkertaisesti
-- Vertailussa neljä sähköistä mallia (Ortovox, Arc'teryx, Scott, Pieps) ja neljä patruunamallia (Mammut Tour 30, Mammut Eiger Free 20, Arva Explore 30 Switch, BCA Float 2.0 42)
+- Vertailussa viisi sähköistä mallia (Ortovox Freeride 28 ja Tour 30, Arc'teryx, Scott, Pieps) ja viisi patruunamallia (Arva Airbag Ride 24 Switch, Arva Explore 30 Switch, Mammut Eiger Free 20, Mammut Tour 30, BCA Float 2.0 42)
 :::
 
 Lumivyöryreppu on reppu, jonka ilmapussi täyttyy laukaisukahvasta vedettäessä. Täyttynyt ilmapussi kasvattaa laskijan tilavuutta, ja liikkuvassa lumimassassa suurikokoiset kappaleet pyrkivät nousemaan pintaan. Tavoitteena on estää hautautuminen kokonaan tai pitää hautautumissyvyys pienenä.
 
-Lumivyöryreppu on täydentävä turvavaruste. Se ei korvaa lumivyörypiipparia, sondaa ja lapiota, joiden on oltava jokaisella rinteiden ulkopuolella liikkuvalla. Perusvarusteita käsitellään artikkelissa [Lumiturvallisuusvarusteet vapaalaskuun: piippari, sonda, lapio ja reppu](/varusteet/lumiturvallisuusvarusteet-vapaalaskuun/).
+Lumivyöryreppu on täydentävä turvavaruste. Se ei korvaa lumivyörypiipparia, sondaa ja lapiota, joiden on oltava jokaisella rinteiden ulkopuolella liikkuvalla. Perusvarusteita käsitellään artikkelissa [Lumiturvallisuusvarusteet vapaalaskuun: piippari, sonda, lapio ja valmiit setit](/varusteet/lumiturvallisuusvarusteet-vapaalaskuun/).
 
 ## Mitä tutkimukset kertovat
 
@@ -61,7 +61,7 @@ Lumivyöryrepuissa on käytössä kaksi päätekniikkaa: paineilma- tai kaasupat
 
 ## Lumivyöryreput vertailussa
 
-Vertailun tuotteet on valittu niin, että mukana on eri järjestelmiä ja hintaluokkia. Hinnat ovat suuntaa-antavia kuluttajahintoja lokakuussa 2026.
+Vertailun tuotteet on valittu niin, että mukana on eri järjestelmiä ja hintaluokkia. Hinnat ovat suuntaa-antavia kuluttajahintoja loka–joulukuussa 2026.
 
 ### Sähköiset lumivyöryreput
 
@@ -70,7 +70,7 @@ nimi: Avabag LiTRIC Freeride 28
 merkki: Ortovox
 tyyppi: Sähkö · superkondensaattori · 28 l
 kuva: tuotteet/ortovox-litric28.jpg
-hinta: 1 099,95 €
+hinta: 1 169,90 €
 kuvaus: Vapaalaskuun suunniteltu lumivyöryreppu, jossa on Ortovoxin ja Arc'teryxin yhdessä kehittämä LiTRIC-järjestelmä. Energia varastoidaan superkondensaattoreihin, joita täydentää litiumioniakku. Täysi lataus riittää vähintään kahteen täyttöön, valmiustila kestää noin 60 tuntia, ja järjestelmä latautuu USB-C:llä noin 25 minuutissa. Valmistajan ilmoittama käyttölämpötila on −30…+45 °C. Pohjaosaan kiinnitetään vetoketjulla eri kokoisia reppuosia, ja turvavarusteille on erillinen tasku. Kokonaispaino on 2 590 g.
 plus: Harjoitustäytöt eivät maksa mitään
 plus: Ei patruunaa: ei lentorajoituksia patruunan osalta
@@ -78,6 +78,25 @@ plus: Kevyt sähköjärjestelmä, modulaarinen reppuosa
 miinus: Hinta
 miinus: Sukset kiinnittyvät vain vinottain, ei A-asentoon
 sopii: laskeet paljon off-pisteä, haluat harjoitella laukaisua ja matkustat lentäen.
+linkki: https://to.scandinavianoutdoor.fi/t/t?a=1119705543&as=2101461952&t=2&tk=1&epi=lumiturvallisuus&url=scandinavianoutdoor.fi/ortovox/talvilajit/laskettelu/lumiturvallisuus/avabag-litric-freeride-28/
+teksti: Katso Avabag LiTRIC Freeride 28
+:::
+
+:::tuote
+nimi: Avabag LiTRIC Tour 30
+merkki: Ortovox
+tyyppi: Sähkö · LiTRIC · 30 l
+kuva: tuotteet/ortovox-litric-tour30.jpg
+hinta: 1 149,90 €
+kuvaus: Saman LiTRIC-järjestelmän retkihiihtoon suunniteltu versio. Sähköinen puhallin täyttää ilmapussin, yksi lataus riittää vähintään kahteen täyttöön, ja järjestelmä pysyy valmiustilassa noin 60 tuntia aina −30 °C:n pakkaseen asti. Lataus USB-C:llä kestää noin 25 minuuttia. Kantojärjestelmä on mitoitettu 42–50 cm:n selän pituudelle, ja repussa on reisihihna, joka estää reppua nousemasta ylös vyöryssä. Reppu on palkittu ISPO- ja Red Dot -palkinnoilla.
+plus: Harjoitustäytöt eivät maksa mitään
+plus: 30 litraa riittää koko päivän retkelle
+plus: Reisihihna pitää repun paikallaan
+miinus: Hinta
+miinus: Selän pituus 42–50 cm ei sovi kaikille, pienempi S-koko on erikseen
+sopii: teet pitkiä nousuja ja haluat sähköisen järjestelmän koko päivän reppuun.
+linkki: https://to.scandinavianoutdoor.fi/t/t?a=1119705543&as=2101461952&t=2&tk=1&epi=lumiturvallisuus&url=scandinavianoutdoor.fi/ortovox/talvilajit/laskettelu/lumiturvallisuus/avabag-litric-tour-30/
+teksti: Katso Avabag LiTRIC Tour 30
 :::
 :::tuote
 nimi: Micon LiTRIC 32
@@ -127,12 +146,29 @@ sopii: haluat useita täyttöjä yhdellä latauksella ja käytät reppua eri pit
 Patruunajärjestelmissä reppu ostetaan yleensä ilman patruunaa, joka hankitaan erikseen. Paineilmapatruunat voi täyttää uudelleen, mutta jokainen täyttö, myös harjoitustäyttö, kuluttaa patruunan.
 
 :::tuote
+nimi: Airbag Ride 24 Switch
+merkki: Arva
+tyyppi: Patruuna · kaksi ilmapussia · 24 l
+kuva: tuotteet/arva-ride24.jpg
+hinta: 639,90 € (ilman patruunaa)
+kuvaus: Vapaalaskuun suunniteltu kompakti lumivyöryreppu, jossa on Arvan Reactor 2.0 -järjestelmä ja kaksi erillistä ilmapussia. Järjestelmässä ei ole elektroniikkaa. Reppu on kehitetty yhdessä Freeride World Tourin mestarin Léo Slemetin kanssa. Lapiolle ja sondalle on oma etutasku. Pelkkä reppuosa painaa 1 260 g, reppu ilmapussijärjestelmineen 1 910 g, hiilikuitupatruunan kanssa 2 230 g ja teräspatruunan kanssa 2 400 g. Reactor-patruuna hankitaan erikseen: teräspatruuna maksaa noin 75 € ja hiilikuitupatruuna noin 165 €.
+plus: Kaksi ilmapussia
+plus: Yksinkertainen järjestelmä ilman elektroniikkaa
+plus: Edullisempi kuin sähköiset reput
+miinus: Patruuna hankitaan erikseen
+miinus: 24 litraa rajaa repun päivälaskuun
+sopii: lasket hissien tuntumassa ja haluat kevyen, kompaktin patruunarepun.
+linkki: https://to.scandinavianoutdoor.fi/t/t?a=1119705543&as=2101461952&t=2&tk=1&epi=lumiturvallisuus&url=scandinavianoutdoor.fi/arva/varusteet/reput-rinkat-ja-laukut/reput/airbag-ride-24-switch/
+teksti: Katso Airbag Ride 24 Switch
+:::
+
+:::tuote
 nimi: Explore 30 Switch
 merkki: Arva
 tyyppi: Patruuna · kaksi ilmapussia · 30 l
 kuva: tuotteet/arva-explore30.jpg
 hinta: 599,95 € (ilman patruunaa)
-kuvaus: Arvan Reactor-järjestelmässä on kaksi erillistä ilmapussia, ja se on valmistajan mukaan yksi markkinoiden kevyimmistä kahden ilmapussin järjestelmistä. Switch-rakenteessa järjestelmäkehikkoon vaihdetaan eri kokoisia reppuosia. Selän pituus on säädettävissä (40–50 cm), turvavarusteille on oma ulkotasku ja laukaisukahvan voi asentaa kummalle puolelle tahansa. Paino on 1 950 g ilman patruunaa, 2 270 g hiilikuitupatruunan kanssa ja 2 440 g teräspatruunan kanssa. Suomessa Reactor-patruunat maksavat noin 75 € (teräs) ja 150 € (hiilikuitu).
+kuvaus: Arvan Reactor-järjestelmässä on kaksi erillistä ilmapussia, ja se on valmistajan mukaan yksi markkinoiden kevyimmistä kahden ilmapussin järjestelmistä. Switch-rakenteessa järjestelmäkehikkoon vaihdetaan eri kokoisia reppuosia. Selän pituus on säädettävissä (40–50 cm), turvavarusteille on oma ulkotasku ja laukaisukahvan voi asentaa kummalle puolelle tahansa. Paino on 1 950 g ilman patruunaa, 2 270 g hiilikuitupatruunan kanssa ja 2 440 g teräspatruunan kanssa. Suomessa Reactor-patruunat maksavat noin 75 € (teräs) ja 165 € (hiilikuitu).
 plus: Kaksi ilmapussia
 plus: Säädettävä selän pituus
 plus: Modulaarinen Switch-rakenne
@@ -206,14 +242,14 @@ Paineilmapatruunat, kuten Mammutin, voi täyttää uudelleen, yleensä sukellus-
 
 ## Lue myös
 
-- [Lumiturvallisuusvarusteet vapaalaskuun: piippari, sonda, lapio ja reppu](/varusteet/lumiturvallisuusvarusteet-vapaalaskuun/)
+- [Lumiturvallisuusvarusteet vapaalaskuun: piippari, sonda, lapio ja valmiit setit](/varusteet/lumiturvallisuusvarusteet-vapaalaskuun/)
 - [Vapaalaskuvarusteet: mitä tarvitset ja missä järjestyksessä ostaa](/varusteet/vapaalaskuvarusteet-mita-tarvitset/)
 - [Vapaalaskureppu: koko, kiinnitykset ja mitä sinne oikeasti pakataan](/varusteet/vapaalaskureppu-koko-ja-pakkaaminen/)
 - [Seuruepelastus vaihe vaiheelta](/lumiturvallisuus/seuruepelastus-vaihe-vaiheelta/)
 
 ## Tietojen ajantasaisuus
 
-Tuotetiedot on tarkistettu valmistajien ja jälleenmyyjien tuotekuvauksista lokakuussa 2026. Hinnat ovat suuntaa-antavia: Ortovoxin, Scottin, Piepsin, Mammutin, Arvan ja BCA:n hinnat ovat saksalaisen Sport Conrad -verkkokaupan hintoja ja Arc'teryxin hinta valmistajan eurooppalaisen verkkokaupan hinta. Hinnat vaihtelevat kaupoittain ja kampanjoiden mukaan.
+Tuotetiedot on tarkistettu valmistajien ja jälleenmyyjien tuotekuvauksista loka–joulukuussa 2026. Hinnat ovat suuntaa-antavia: Ortovoxin LiTRIC-reppujen, Arva Airbag Ride 24 Switchin ja Reactor-patruunoiden hinnat ovat suomalaisen verkkokaupan hintoja joulukuussa 2026. Scottin, Piepsin, Mammutin, Arva Explore 30 Switchin ja BCA:n hinnat ovat saksalaisen Sport Conrad -verkkokaupan hintoja ja Arc'teryxin hinta valmistajan eurooppalaisen verkkokaupan hinta. Hinnat vaihtelevat kaupoittain ja kampanjoiden mukaan.
 
 **Tämä artikkeli ei korvaa lumiturvallisuuskoulutusta.** Käy lumiturvallisuuskurssi ennen kuin liikut merkittyjen rinteiden ulkopuolella.
 

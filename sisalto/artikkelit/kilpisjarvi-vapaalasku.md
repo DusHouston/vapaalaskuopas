@@ -1,9 +1,9 @@
 ---
-otsikko: Kilpisjärvi vapaalaskijalle: maasto, säännöt ja mitä pitää tietää etukäteen
+otsikko: Kilpisjärvi vapaalaskijalle: maasto, säännöt, lumivyöryvaara ja mitä pitää tietää etukäteen
 kuvaus: Suomen alppisin vapaalaskukohde ilman yhtään hissiä. Tunturit ja korkeuserot, Mallan luonnonpuiston talvisäännöt, ennustetilanne ja käytännön palvelut.
 kategoria: kohteet
 paivays: 2026-08-11
-paivitetty: 2026-08-11
+paivitetty: 2026-12-14
 avainsanat: [Kohteet, Kilpisjärvi, Vapaalasku]
 nosto: true
 luonnos: false
@@ -14,7 +14,7 @@ luonnos: false
 - Saana 1 029 m, Iso-Malla 951 m; järven pinta 473 m, joten korkeuseroa on 250–550 m
 - Mallan luonnonpuistossa saa lumipeitteen aikana liikkua omin voimin myös reittien ulkopuolella
 - Kuuluu Ilmatieteen laitoksen ennustealueisiin, mutta paikallista tarkennettua ennustetta ei ole
-- Retkeilykeskus ei vuokraa lumivyöryvarusteita — ne on tuotava mukana
+- Retkeilykeskus ei vuokraa lumivyöryvarusteita — ne on tuotava mukana tai varattava etukäteen
 :::
 
 Kilpisjärvi on Suomen alppisin vapaalaskukohde. Korkeuserot ovat maan suurimmat, maasto jyrkintä ja lumipeite paksuin. Se on myös kohde, jossa ei ole hissejä, ei rinnepalvelua eikä paikallista lumivyöryennustetta.
@@ -103,7 +103,7 @@ Kiellettyä ovat muun muassa moottoriajoneuvot, nuotion teko, telttailu muualla 
 
 Tämä on olennainen ero Ylläkseen verrattuna, ja se kannattaa ottaa huomioon: aluetason ennuste ei kerro yksittäisen rinteen tilannetta, ja täällä ei ole ketään joka täydentäisi sitä paikallishavainnoilla.
 
-**Vyöryjä tapahtuu.** Maaliskuussa 2025 Salmivaarassa laukesi lumivyöry, jonka jäljistä käynnistyi laaja pelastusoperaatio kolmen helikopterin voimin. Kukaan ei jäänyt vyöryn alle. Samana päivänä vaara-aste Kilpisjärvellä oli **3 eli merkittävä**, ja lumensyvyys enimmillään 164 cm.
+**Vyöryjä tapahtuu.** Maaliskuussa 2025 Salmivaarassa laukesi lumivyöry, jonka jäljistä käynnistyi laaja pelastusoperaatio kolmen helikopterin voimin. Kukaan ei jäänyt vyöryn alle. Samana päivänä vaara-aste Kilpisjärvellä oli **3 eli huomattava**, ja lumensyvyys enimmillään 164 cm.
 
 Alueella ei myöskään ole rinnepalvelua eikä partiota. Lähin organisoitu apu on kaukana, mikä korostaa entisestään sitä, että pelastus on seurueen vastuulla. [Lue seuruepelastuksesta](/lumiturvallisuus/seuruepelastus-vaihe-vaiheelta/).
 
@@ -120,7 +120,7 @@ Talvi alkaa tyypillisesti lokakuussa ja kestää toukokuulle. Ladut ajetaan helm
 **Majoitus ja vuokraus.** Kilpisjärven Retkeilykeskus tarjoaa huoneita, mökkejä ja leirintäalueen sekä välinevuokrauksen. Vuokrahinnat kaudella 2026: tunturisuksisetti 40 €/vrk, nousukarvat 7 €/vrk, lumikengät 20 €/vrk.
 
 :::huomio
-**Lumivyöryvarusteita ei ole vuokralistalla.** Piippari, sonda ja lapio on tuotava mukana. Tämä on Kilpisjärven käytännön erityispiirre: varusteita ei saa paikan päältä, joten puutteita ei voi paikata jälkikäteen.
+**Retkeilykeskuksen vuokralistalla ei ole lumivyöryvarusteita.** Piippari, sonda ja lapio on tuotava mukana tai varattava etukäteen. Lapland Outdoor vuokraa varusteita, joiden nouto onnistuu Muoniosta tai Kilpisjärveltä, ja verkossa toimivat vuokraamot toimittavat lumiturvallisuussettejä postitse. Vaihtoehdot on koottu oppaaseen [Lumiturvallisuusvarusteiden ja vapaalaskuvälineiden vuokraus](/varusteet/vuokraus-lumiturvallisuusvarusteet/). Paikan päällä puutteita on vaikea paikata, joten varusteet kannattaa varmistaa ennen matkaa.
 :::
 
 **Oppaat.** Alueella toimii useampi opasyritys, muun muassa Lapland Guiding ja Arctic Mountain Guides. Osa vaatii osallistujilta omat lumivyöryvarusteet ja oman vakuutuksen.

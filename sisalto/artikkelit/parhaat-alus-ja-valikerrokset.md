@@ -1,5 +1,5 @@
 ---
-otsikko: Parhaat alus- ja välikerrokset vapaalaskuun
+otsikko: Parhaat välikerrokset ja aluskerrokset vapaalaskuun 2026
 kuvaus: Aluskerros pitää ihon kuivana, välikerros pitää lämmön. Tässä parhaat aluspaidat, fleecet ja kevyttoppatakit vapaalaskuun hintoineen.
 kategoria: vaatteet
 paivays: 2026-10-21

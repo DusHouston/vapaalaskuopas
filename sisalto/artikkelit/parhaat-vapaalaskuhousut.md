@@ -1,5 +1,5 @@
 ---
-otsikko: Parhaat vapaalaskuhousut ja haalarihousut 2026
+otsikko: Parhaat kuorihousut ja haalarihousut vapaalaskuun 2026
 kuvaus: Vertailimme 13 kuori-, toppa- ja haalarihousua vapaalaskuun: Norrøna, Arc'teryx, Peak Performance, Halti ja muut. Plussat, miinukset ja hinnat.
 kategoria: vaatteet
 paivays: 2026-10-21

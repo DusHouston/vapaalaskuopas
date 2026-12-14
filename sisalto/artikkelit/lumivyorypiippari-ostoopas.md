@@ -124,7 +124,7 @@ Piipparin valinta on yksinkertaisempi kuin miltä hyllyn edessä näyttää. Vaa
 Se mikä erottaa nopean etsinnän hitaasta, ei ole laite vaan harjoittelu. Sama piippari löytää uhrin kolmessa minuutissa harjaantuneessa kädessä ja viidessätoista harjaantumattomassa — ja tuo ero on selviytymiskäyrällä ratkaiseva.
 
 
-Esimerkkimallit teknisine tietoineen esitellään artikkelissa [Lumiturvallisuusvarusteet vapaalaskuun: piippari, sonda, lapio ja reppu](/varusteet/lumiturvallisuusvarusteet-vapaalaskuun/).
+Esimerkkimallit teknisine tietoineen esitellään artikkelissa [Lumiturvallisuusvarusteet vapaalaskuun: piippari, sonda, lapio ja valmiit setit](/varusteet/lumiturvallisuusvarusteet-vapaalaskuun/).
 
 ---
 

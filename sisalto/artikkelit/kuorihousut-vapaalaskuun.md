@@ -16,6 +16,8 @@ luonnos: false
 - Kiinteät lumisuojat lahkeensuussa toimivat paremmin kuin erilliset
 :::
 
+**Mitä kuorihousut tarkoittavat?** Kuorihousut ovat vedenpitävät, tuulenpitävät ja hengittävät housut ilman lämpöeristettä. Ne puetaan aluskerroksen päälle, ja lämpöä säädetään sen mukaan, mitä alla on. Haalarihousuissa eli bib-housuissa kuorimateriaali jatkuu henkseleillä rintaan asti, mikä estää lunta pääsemästä vyötärölle.
+
 Kuorihousut jäävät vapaalaskussa aina takin varjoon, ja se on virhe. Housut ovat se vaate, joka on kosketuksissa lumen kanssa koko päivän: istut lumessa taukoa pitäessä, kaivat kuoppaa polvillasi, kannat suksia olalla niin että terät hankaavat lahjetta, ja nousussa juuri jalkojen tuuletus ratkaisee sen, hikoiletko vai et.
 
 ## Haalari vai tavalliset housut

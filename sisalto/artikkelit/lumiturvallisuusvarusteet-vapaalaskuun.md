@@ -1,9 +1,9 @@
 ---
-otsikko: Lumiturvallisuusvarusteet vapaalaskuun: piippari, sonda, lapio ja reppu
-kuvaus: Lumivyörypiippari, sonda ja lapio muodostavat vapaalaskijan pakollisen turvavarustuksen. Varusteiden vaatimukset, valintaperusteet ja esimerkkimallit teknisine tietoineen.
+otsikko: Lumiturvallisuusvarusteet vapaalaskuun: piippari, sonda, lapio ja valmiit setit
+kuvaus: Lumivyörypiippari, sonda ja lapio ovat vapaalaskijan pakolliset turva- ja suojavarusteet. Vaatimukset, valintaperusteet, piipparit, valmiit lumiturvallisuussetit ja reput teknisine tietoineen.
 kategoria: varusteet
 paivays: 2026-10-21
-paivitetty: 2026-10-21
+paivitetty: 2026-12-14
 avainsanat: [Vapaalasku, Lumiturvallisuus, Vertailu]
 nosto: false
 luonnos: false
@@ -15,6 +15,7 @@ luonnos: false
 - Seurue saa hautautuneen esiin keskimäärin kymmenessä minuutissa, kun organisoidun pelastuksen saapumiseen kuluu noin 90 minuuttia
 - **Piippari:** kolmen antennin digitaalinen laite, jossa on merkitsemistoiminto. Se kannetaan vartalolla, ei repussa
 - **Sonda:** vähintään 240 cm, mieluiten 260–280 cm. **Lapio:** metallinen kuuppa
+- **Lumiturvallisuussetti** eli valmis piippari-, sonda- ja lapiopaketti on usein edullisempi kuin samat varusteet erikseen
 - Varusteista on hyötyä vain, jos niiden käyttöä on harjoiteltu
 :::
 
@@ -45,9 +46,42 @@ Piipparin toimintaperiaate ja valinta on käsitelty tarkemmin oppaassa [Lumivyö
 | Pieps Pro IPS | 3 | 70 m | Merkitseminen |
 | Arva Evo BT | 3 | 60 m | Merkitseminen |
 | BCA Tracker4 | 3 | 55 m | Signaalin vaimennus |
+| Ortovox Focus Voice | 3 | 80 m | Merkitseminen |
 | Ortovox Diract Voice | 3 | 50 m | Merkitseminen |
 
 Etsintäkantamat ovat valmistajien ilmoittamia arvoja. Ortovox Diract Voicessa on ladattava akku ja puheohjaus, joka opastaa etsinnässä. Piippari kannetaan aina vartalolla omassa valjaassaan tai housujen vetoketjullisessa taskussa. Repussa se voi irrota käyttäjästä vyöryn aikana.
+
+:::tuote
+nimi: Evo BT
+merkki: Arva
+tyyppi: Lumivyörypiippari · 3 antennia
+kuva: tuotteet/arva-evo-bt.jpg
+hinta: 299,90 €
+kuvaus: Kolmen antennin digitaalinen piippari, jonka etsintäkantama on valmistajan mukaan 60 metriä. Usean hautautuneen tilanteessa paikannetun signaalin voi merkitä. Laite painaa 198 g. Bluetooth-yhteyden kautta laitteen ohjelmisto päivitetään ja asetuksia muutetaan sovelluksella.
+plus: Kevyt, 198 g
+plus: Merkitsemistoiminto
+plus: Ohjelmistopäivitykset sovelluksella
+miinus: 60 metrin kantama on kapeampi kuin kalleimmissa malleissa
+sopii: tarvitset kevyen ja selkeän perustason piipparin.
+linkki: https://to.scandinavianoutdoor.fi/t/t?a=1119705543&as=2101461952&t=2&tk=1&epi=lumiturvallisuus&url=scandinavianoutdoor.fi/arva/talvilajit/laskettelu/lumiturvallisuus/evo-bt/
+teksti: Katso Evo BT
+:::
+
+:::tuote
+nimi: Focus Voice
+merkki: Ortovox
+tyyppi: Lumivyörypiippari · 3 antennia · puheohjaus
+kuva: tuotteet/ortovox-focus-voice.jpg
+hinta: 379,90 €
+kuvaus: Kolmen antennin piippari, jonka etsintäkantama on valmistajan mukaan 80 metriä. Puheohjaus antaa etsintäohjeet ääneen, jolloin katse voi pysyä vyörymassassa. Laite painaa 185 g ja sen mitat ovat 12 × 7 × 2,3 cm.
+plus: Laaja 80 metrin etsintäkantama
+plus: Puheohjaus etsinnän aikana
+plus: Kevyt, 185 g
+miinus: Kalliimpi kuin perustason mallit
+sopii: haluat laajan etsintäkaistan ja puheohjauksen.
+linkki: https://to.scandinavianoutdoor.fi/t/t?a=1119705543&as=2101461952&t=2&tk=1&epi=lumiturvallisuus&url=scandinavianoutdoor.fi/ortovox/talvilajit/laskettelu/lumiturvallisuus/focus-voice/
+teksti: Katso Focus Voice
+:::
 
 ## Sonda
 
@@ -174,6 +208,63 @@ linkki: https://to.scandinavianoutdoor.fi/t/t?a=1119705543&as=2101461952&t=2&tk=
 teksti: Katso Ski Trip
 :::
 
+## Valmiit lumiturvallisuussetit
+
+Lumiturvallisuussetti sisältää piipparin, sondan ja lapion samassa paketissa. Setti on yleensä edullisempi kuin samat varusteet erikseen ostettuina, ja sen osat on valmiiksi mitoitettu toimimaan yhdessä. Kun settiä valitaan, kannattaa tarkistaa erityisesti sondan pituus, sillä useissa seteissä se on 240 cm eli suositeltu vähimmäispituus.
+
+:::tuote
+nimi: Safety Box Evo BT
+merkki: Arva
+tyyppi: Lumiturvallisuussetti · piippari, sonda, lapio
+kuva: tuotteet/arva-safety-box.jpg
+hinta: 379,90 €
+kuvaus: Setissä on Evo BT -piippari (3 antennia, 60 m, merkitsemistoiminto, 198 g), Spark 240 -sonda (240 cm, 250 g) ja Access TS -lapio, jonka pituus on 56 cm kasattuna ja 74,5 cm koottuna ja paino 620 g. Erikseen ostettuna pelkkä Evo BT -piippari maksaa 299,90 €.
+plus: Edullisin tapa hankkia koko perusvarustus
+plus: Kevyt kokonaisuus
+plus: Piippari on päivitettävä
+miinus: Sonda on 240 cm ja 12 mm:n putkea
+miinus: Lapion kuuppa ja varsi ovat kompaktit
+sopii: hankit ensimmäiset lumiturvallisuusvarusteet ja haluat kevyen kokonaisuuden.
+linkki: https://to.scandinavianoutdoor.fi/t/t?a=1119705543&as=2101461952&t=2&tk=1&epi=lumiturvallisuus&url=scandinavianoutdoor.fi/arva/talvilajit/laskettelu/lumiturvallisuus/safety-box-evo-bt/
+teksti: Katso Safety Box Evo BT
+:::
+
+:::tuote
+nimi: Rescue Set Diract Voice
+merkki: Ortovox
+tyyppi: Lumiturvallisuussetti · piippari, sonda, lapio
+kuva: tuotteet/ortovox-set-diract.jpg
+hinta: 399,90 €
+kuvaus: Setissä on Diract Voice -piippari, Probe Alu 240 -sonda ja Shovel Beast -lapio. Piippari on kolmen antennin laite, jonka etsintäkantama on 50 metriä. Siinä on ladattava akku, puheohjaus, Bluetooth-yhteys ja Recco-heijastin, ja valmistaja antaa sille viiden vuoden takuun.
+plus: Ladattava akku, ei paristojen vaihtoa
+plus: Puheohjaus ja Recco-heijastin
+plus: Shovel Beast on täysikokoinen lapio
+miinus: Piipparin 50 metrin kantama on vertailun kapein
+miinus: Sonda on 240 cm
+sopii: haluat ladattavan piipparin ja täysikokoisen lapion samassa paketissa.
+linkki: https://to.scandinavianoutdoor.fi/t/t?a=1119705543&as=2101461952&t=2&tk=1&epi=lumiturvallisuus&url=scandinavianoutdoor.fi/ortovox/talvilajit/laskettelu/lumiturvallisuus/rescue-set-dir-voice/
+teksti: Katso Rescue Set Diract Voice
+:::
+
+:::tuote
+nimi: Rescue Set Focus Voice Light
+merkki: Ortovox
+tyyppi: Lumiturvallisuussetti · piippari, sonda, lapio
+kuva: tuotteet/ortovox-set-focus.jpg
+hinta: 499,90 €
+kuvaus: Setissä on Focus Voice -piippari (3 antennia, 80 m, puheohjaus, 185 g), Probe 240 -sonda (240 g) ja Shovel Pro Light -lapio (440 g), joka täyttää UIAA 156 -standardin vaatimukset. Kokonaisuus on suunniteltu retkihiihtoon, jossa jokainen gramma kannetaan nousussa.
+plus: Laaja 80 metrin etsintäkantama
+plus: Kevyt kokonaisuus
+plus: UIAA 156 -standardin mukainen lapio
+miinus: Esiteltyjen settien kallein
+miinus: Sonda on 240 cm
+sopii: teet nousuja ja haluat kevyen setin laajalla etsintäkantamalla.
+linkki: https://to.scandinavianoutdoor.fi/t/t?a=1119705543&as=2101461952&t=2&tk=1&epi=lumiturvallisuus&url=scandinavianoutdoor.fi/ortovox/talvilajit/laskettelu/lumiturvallisuus/rescue-set-focus-voice-lgt/
+teksti: Katso Rescue Set Focus Voice Light
+:::
+
+Jos sondan pituus jää setissä 240 senttiin, sen voi myöhemmin täydentää pidemmällä sondalla, esimerkiksi 280 cm:n mallilla.
+
 ## Reppu ja turvavarusteiden säilytys
 
 Lapio ja sonda säilytetään repussa omassa taskussaan, josta ne saadaan esiin ilman, että muut varusteet on purettava. Päivälaskuun riittää tyypillisesti 25–32 litran reppu. Repun ominaisuuksia ja pakkaamista käsitellään oppaassa [Vapaalaskureppu: koko, kiinnitykset ja mitä sinne oikeasti pakataan](/varusteet/vapaalaskureppu-koko-ja-pakkaaminen/).
@@ -276,10 +367,12 @@ Samassa aineistossa ilmapussi jäi täyttymättä noin viidesosassa tapauksista,
 
 | Varuste | Esimerkki | Hinta |
 |---|---|---|
-| Lumivyörypiippari | Kolmen antennin malli, jossa on merkitsemistoiminto | mallista riippuen |
+| Lumivyörypiippari | Arva Evo BT | 299,90 € |
 | Sonda | Arva Guide 260 | 85 € |
 | Lapio | Ortovox Shovel Beast | 65 € |
 | Reppu | Osprey Soelden 25 | 149,90 € |
+
+Vaihtoehtoisesti piippari, sonda ja lapio saa samassa paketissa: Arva Safety Box Evo BT maksaa 379,90 €.
 
 ## Koulutus ja harjoittelu
 
@@ -292,6 +385,14 @@ Lumiturvallisuuskurssi on edellytys rinteiden ulkopuolella liikkumiselle. Suomes
 ### Riittääkö pelkkä piippari?
 
 Ei riitä. Piipparilla hautautunut paikannetaan, mutta ilman sondaa ja lapiota häntä ei saada esiin riittävän nopeasti. Jokaisella seurueen jäsenellä on oltava kaikki kolme varustetta, koska kuka tahansa voi olla hautautunut tai pelastaja.
+
+### Kannattaako ostaa valmis lumiturvallisuussetti?
+
+Setti on yleensä edullisin tapa hankkia kaikki kolme varustetta kerralla, ja sen osat sopivat yhteen. Sondan pituus kannattaa tarkistaa, koska seteissä se on usein 240 cm.
+
+### Voiko lumiturvallisuusvarusteet vuokrata?
+
+Voi. Vuokrausvaihtoehtoja on koottu oppaaseen [Lumiturvallisuusvarusteiden ja vapaalaskuvälineiden vuokraus](/varusteet/vuokraus-lumiturvallisuusvarusteet/).
 
 ### Kumpi on tärkeämpi, lumivyöryreppu vai koulutus?
 
@@ -306,7 +407,7 @@ Koulutus. Lumivyöryreppu vaikuttaa vasta onnettomuuden jälkeen, kun taas koulu
 
 ## Tietojen ajantasaisuus
 
-Tuotetiedot on tarkistettu valmistajien tuotekuvauksista lokakuussa 2026. Piippareiden etsintäkantamat ovat valmistajien ilmoittamia arvoja. Hinnat ovat suuntaa-antavia ja voivat muuttua.
+Tuotetiedot on tarkistettu valmistajien tuotekuvauksista loka–joulukuussa 2026. Piippareiden etsintäkantamat ovat valmistajien ilmoittamia arvoja. Hinnat ovat suuntaa-antavia ja voivat muuttua.
 
 Tuotelinkit ovat kumppanuuslinkkejä. Tuotteet on valittu niiden ominaisuuksien perusteella, eikä esittelystä ole maksettu.
 

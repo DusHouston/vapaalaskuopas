@@ -1,5 +1,5 @@
 ---
-otsikko: Nousukarvat: materiaali, kiinnitys ja huolto ilman turhaa mystiikkaa
+otsikko: Nousukarvat: valinta, mitoitus ja huolto
 kuvaus: Mohair vai nylon, miten karvat mitoitetaan, miksi liima pettää pakkasessa ja mitä tehdä kun karva ei enää pidä. Käytännön opas vapaalaskijalle.
 kategoria: varusteet
 paivays: 2026-08-10

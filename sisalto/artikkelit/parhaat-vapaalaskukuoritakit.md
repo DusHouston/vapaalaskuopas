@@ -1,5 +1,5 @@
 ---
-otsikko: Parhaat vapaalaskukuoritakit 2026: 14 takkia vertailussa
+otsikko: Paras kuoritakki vapaalaskuun 2026: 14 kuoritakkia vertailussa
 kuvaus: Vertailimme 14 kuoritakkia vapaalaskuun: Norrøna, Arc'teryx, Peak Performance, Haglöfs, Halti ja muut. Plussat, miinukset ja hinnat.
 kategoria: vaatteet
 paivays: 2026-10-21

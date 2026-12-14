@@ -1,9 +1,9 @@
 ---
-otsikko: Ylläs vapaalaskijalle: merkityt off-piste-rinteet, paikallinen ennuste ja säännöt
-kuvaus: Ylläs on ainoa suomalainen hiihtokeskus, jolla on oma lumivyöryennuste. Mitä off-pistestä pitää tietää, missä saa skinnata ja mitä hiihtokeskuksen ulkopuolella pätee.
+otsikko: Ylläs vapaalaskijalle: off-piste-rinteet, lumivyöryvaara, paikallinen ennuste ja säännöt
+kuvaus: Ylläksen rinteet vapaalaskijan silmin: merkityt off-piste-rinteet, lumivyöryt Kesänkitunturilla, paikallinen lumivyöryennuste, skinnauksen säännöt ja varusteiden vuokraus.
 kategoria: kohteet
 paivays: 2026-08-11
-paivitetty: 2026-08-11
+paivitetty: 2026-12-14
 avainsanat: [Kohteet, Ylläs, Vapaalasku]
 luonnos: false
 ---
@@ -16,7 +16,7 @@ luonnos: false
 - Tavallinen tapaturmavakuutus ei yleensä korvaa luonnonvaraisilla alueilla sattuvia vahinkoja
 :::
 
-Ylläs on Suomen paras paikka aloittaa vapaalasku. Syy ei ole maasto vaan infrastruktuuri: se on ainoa suomalainen hiihtokeskus, jossa on oma lumivyöryennuste, piipparien testausasemat ja partio, joka valvoo off-piste-alueita.
+Ylläs on Suomen paras paikka aloittaa vapaalasku. Syy ei ole maasto vaan infrastruktuuri: se oli ensimmäinen suomalainen hiihtokeskus, jolla on oma paikallinen lumivyöryennuste, ja siellä on lisäksi piipparien testausasemat ja partio, joka valvoo off-piste-alueita.
 
 Aloittelija saa siis harjoitella ympäristössä, jossa on turvaverkkoa. Se ei tarkoita, ettei vaaraa olisi.
 
@@ -75,7 +75,7 @@ Käytännössä tämä tarkoittaa, että saat Ylläksellä tarkempaa tietoa kuin
 
 **Hiihtokeskuksen virallinen kanta on selvä:** kunnostetuilla rinteillä ei ole lumivyöryvaaraa, mutta alueen luonnonvaraisilla tuntureilla vyöryjä esiintyy joka talvi.
 
-### Yksi tapaus, joka kannattaa tietää
+### Lumivyöryt Ylläksellä: Kesänkitunturi 2025
 
 Maaliskuussa 2025 laukesi lumivyöry **Kesänkitunturin kaakkoisrinteellä** — siis yhdellä alueen suosituimmista vapaalaskukohteista. Ihmisiä ei jäänyt alle.
 
@@ -92,6 +92,8 @@ Ylläksellä on jotain, mitä kannattaa käyttää ja mikä on useimmiten maksut
 **Harjoittelulaitteisto** Äkäslompolon hiihtokoululla piipparietsinnän harjoitteluun.
 
 Käytä molempia. Etsintätaito rapistuu nopeasti, ja kauden ensimmäinen harjoitus kannattaa tehdä ennen ensimmäistä laskua eikä sen jälkeen.
+
+Merkityillä off-piste-rinteillä ja tuntureilla jokaisella seurueen jäsenellä on oltava piippari, sonda ja lapio. Varusteiden valintaa käsitellään oppaassa [Lumiturvallisuusvarusteet vapaalaskuun](/varusteet/lumiturvallisuusvarusteet-vapaalaskuun/).
 
 ## Pallas-Yllästunturin kansallispuisto
 
@@ -118,7 +120,7 @@ Kauden 2026–2027 aukioloaikoja ei ole vielä julkaistu.
 
 ## Palvelut ja kurssit
 
-**Vuokraamot:** Ylläsjärvellä Hill Ski Rent ja Saaga Ski Rental, Äkäslompolossa Y1 Ski Rental. Touring-kaluston ja lumivyöryvarusteiden saatavuus vaihtelee, joten varmista se vuokraamolta etukäteen — erityisesti sesonkiviikoilla.
+**Vuokraamot:** Ylläsjärvellä Hill Ski Rent ja Saaga Ski Rental, Äkäslompolossa Y1 Ski Rental. Touring-kaluston ja lumivyöryvarusteiden saatavuus vaihtelee, joten varmista se vuokraamolta etukäteen — erityisesti sesonkiviikoilla. Vuokrausvaihtoehtoja on koottu oppaaseen [Lumiturvallisuusvarusteiden ja vapaalaskuvälineiden vuokraus](/varusteet/vuokraus-lumiturvallisuusvarusteet/).
 
 **Kurssit:** Ski Patrol Ylläs järjestää FINLAV-järjestelmän mukaisia lumiturvallisuuskursseja. Kaudella 2025–2026 tarjolla oli neljä Lumiturvallisuus 1 -kurssia hintaan **336 € kahden päivän kurssilta**.
 
@@ -126,7 +128,7 @@ Tämä on merkittävä tieto: kurssi on selvästi alueen edullisimpia, ja sen j�
 
 ## Kenelle Ylläs sopii
 
-**Sopii aloittelijalle** paremmin kuin mikään muu suomalainen kohde. Hissit vievät ylös, partio valvoo, paikallinen ennuste on tarkempi kuin muualla, ja harjoittelupaikat ovat valmiina.
+**Sopii aloittelijalle** erityisen hyvin. Hissit vievät ylös, partio valvoo, paikallinen ennuste tarkentaa aluetason ennustetta, ja harjoittelupaikat ovat valmiina.
 
 **Sopii myös kokeneelle**, jos hakee helppoa logistiikkaa ja pitkiä rinteitä. Maasto ei ole yhtä jyrkkää kuin Kilpisjärvellä, mutta hissituettu nousu tarkoittaa selvästi enemmän laskuja päivässä.
 

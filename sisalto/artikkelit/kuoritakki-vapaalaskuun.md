@@ -18,6 +18,8 @@ luonnos: false
 - Kuluva osa ei ole membraani vaan pintakyllästys. Se pitää uusia säännöllisesti
 :::
 
+**Mikä on kuoritakki?** Kuoritakki on vaatekerrastan uloin kerros: vedenpitävä, tuulenpitävä ja hengittävä takki, jossa ei ole omaa lämpöeristettä. Sen tehtävä on pitää lumi, vesi ja tuuli ulkona ja päästää hiki höyrynä läpi. Lämmön tuottavat sen alla olevat alus- ja välikerrokset, joten samaa kuoritakkia voi käyttää pakkasella ja keväthangilla.
+
 Kuoritakki on vapaalaskuvarusteista se, jossa hintahaarukka on leveämpi kuin missään muualla ja jossa markkinointi on pisimmälle vietyä. Samasta hyllystä löytyy 120 euron ja 700 euron takki, jotka molemmat lupaavat olevansa vedenpitäviä ja hengittäviä.
 
 Ero on todellinen, mutta se ei näy niissä luvuissa, joihin katse ensin kiinnittyy.

@@ -1,5 +1,5 @@
 ---
-otsikko: Välikerros ja lämpötakki: ristikkofleece, aktiivieriste, untuva vai synteettinen
+otsikko: Välikerros: mikä se on ja miten valita fleece, aktiivieriste tai lämpötakki
 kuvaus: Kaksi eri eristävää kerrosta, kaksi eri tehtävää. Mitä clo-luvut kertovat, miksi untuvan fill power ei kerro lämmöstä ja mitä hydrofobinen käsittely oikeasti lupaa.
 kategoria: vaatteet
 paivays: 2026-10-10
