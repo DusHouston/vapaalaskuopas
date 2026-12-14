@@ -1297,7 +1297,7 @@ dialog::backdrop { background: rgba(16,30,52,.45); backdrop-filter: blur(2px); }
   --r-iso: 14px;
   --otsikko: "Schibsted Grotesk", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
   --teksti:  "Schibsted Grotesk", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-  --leipa:   "Source Serif 4", Georgia, "Times New Roman", serif;
+  --leipa:   "Schibsted Grotesk", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
 }
 
 body { font-size: 16.5px; line-height: 1.6; color: var(--muste); }
@@ -1541,3 +1541,10 @@ body:has(.kuvakansi) .ylapalkki:has(.auki) {
 .pk-nosto { text-transform: none; letter-spacing: 0; font-size: .76rem; font-weight: 650; border-radius: 999px; padding: 4px 10px; }
 .luonnos-merkki, .osto-merkki, .aiheryhma h3, .taulukko-kaari td:not(:first-child)::before { text-transform: none; letter-spacing: 0; }
 .pikakatsaus { border-radius: 18px; }
+
+/* Yksi fontti koko sivustolle */
+html, body, button, input, select, textarea, kbd, code { font-family: "Schibsted Grotesk", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+.teksti { font-size: 1.06rem; line-height: 1.7; }
+.ek-kansi p, .ek-otsikko p, .ingressi, .tuote-kuvaus { font-family: inherit; }
+.ek-kansi .kaari-reuna { fill: var(--pinta-2); }
+.ek-kansi { padding-bottom: clamp(30px, 5vw, 70px); }
