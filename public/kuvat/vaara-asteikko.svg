@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 452" width="100%" role="img" aria-labelledby="t d">
   <title id="t">Lumivyöryvaaran viisiportainen asteikko</title>
-  <desc id="d">Tasot 1 vähäinen, 2 kohtalainen, 3 merkittävä, 4 suuri ja 5 erittäin suuri kuvauksineen. Suurin osa onnettomuuksista sattuu tasoilla 2 ja 3.</desc>
+  <desc id="d">Tasot 1 pieni, 2 kohtalainen, 3 huomattava, 4 suuri ja 5 erittäin suuri kuvauksineen. Suurin osa onnettomuuksista sattuu tasoilla 2 ja 3.</desc>
   <style>
     .s  { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
     .ink   { fill: #131c22; }
@@ -44,7 +44,7 @@
     <text class="muted" x="0" y="40" font-size="13">Eurooppalainen viisiportainen asteikko, käytössä myös Suomessa</text>
     <rect class="hair" x="0" y="56" width="760" height="62" rx="8" fill="#6aa84f" stroke-width="1"/>
     <text x="26" y="96" font-size="30" font-weight="700" fill="#0b0b0b">1</text>
-    <text x="66" y="83" font-size="16" font-weight="700" fill="#0b0b0b">Vähäinen</text>
+    <text x="66" y="83" font-size="16" font-weight="700" fill="#0b0b0b">Pieni</text>
     <text x="66" y="103" font-size="13.5" fill="#0b0b0b" opacity="0.92">Lumivyöryt epätodennäköisiä. Yksittäisiä heikkoja kohtia voi olla.</text>
     <rect class="hair" x="0" y="126" width="760" height="62" rx="8" fill="#f1c232" stroke-width="1"/>
     <text x="26" y="166" font-size="30" font-weight="700" fill="#0b0b0b">2</text>
@@ -52,7 +52,7 @@
     <text x="66" y="173" font-size="13.5" fill="#0b0b0b" opacity="0.92">Ihmisen laukaisema vyöry mahdollinen rajatuissa paikoissa.</text>
     <rect class="hair" x="0" y="196" width="760" height="62" rx="8" fill="#e8892b" stroke-width="1"/>
     <text x="26" y="236" font-size="30" font-weight="700" fill="#0b0b0b">3</text>
-    <text x="66" y="223" font-size="16" font-weight="700" fill="#0b0b0b">Merkittävä</text>
+    <text x="66" y="223" font-size="16" font-weight="700" fill="#0b0b0b">Huomattava</text>
     <text x="66" y="243" font-size="13.5" fill="#0b0b0b" opacity="0.92">Ihmisen laukaisema vyöry todennäköinen. Luonnollinen mahdollinen.</text>
     <rect class="hair" x="0" y="266" width="760" height="62" rx="8" fill="#cc2b2b" stroke-width="1"/>
     <text x="26" y="306" font-size="30" font-weight="700" fill="#ffffff">4</text>
